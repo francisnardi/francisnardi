@@ -2,7 +2,7 @@
 
 **Senior Backend Engineer · Python · Go · .NET · Distributed Systems · FinTech & Capital Markets**
 
-I have 11+ years in software engineering, including backends for banks and financial platforms. I care most about systems where correctness matters: payments that move once, trades that reconcile, and records you can audit later. MSc in Computer Science (UNICAMP).
+I have 12+ years in software engineering, including backends for banks and financial platforms. I care most about systems where correctness matters: payments that move once, trades that reconcile, and records you can audit later. MSc in Computer Science (UNICAMP).
 
 **Open to:** senior / staff backend roles and contracts, 100% remote (Brazil, UTC-3): CLT, PJ, or international B2B.
 
